@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Hiroshima sans","Yu Gothic", sans-serif;
+    background: linear-gradient(135deg, #6a5af9, #d66ef9);
+}
+
+#quiz-container {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    width: 380px;
+    text-align: center;
+}
+
+#question-text {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+#question-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+#question-text {
+    margin: 0; /* question-areaの方でmarginを管理するので０に */
+}
+
+#speak-btn {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 8px;
+    transition: background 0.2s ease;
+}
+
+#speak-btn:hover {
+    background: #eee;
+}
+
+#choices {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.choice-btn{
+    position: relative;
+    padding: 14px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    background: #f9f9f9;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+}
+
+.choice-btn:hover {
+    background: #6a5af9;
+    color: #fff;
+    border-color: #6a5af9;
+    transform: translateY(-2px);
+}
+
+.choice-number {
+    font-weight: bold;
+    color: #999;
+    width: 24px;
+    text-align: left;
+}
+
+.choice-btn:hover .choice-number {
+    color: #fff;
+}
+
+.choice-text {
+    flex: 1;
+    text-align: center;
+    margin-right: 24px; /*番号の幅分ずらして本当の中央に見せる*/
+}
+
+#result-text{
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    min-height: 28px;
+}
+
+#next-btn{
+    margin-top: 10px;
+    padding: 12px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;
+    background: #333;
+    color: #fff;
+    cursor: pointer;
+}
+
+#next-btn:hover {
+    background: #555;
+}
+
+.choice-btn.correct {
+    background: rgba(76, 175, 80, 0.4); /*半透明の緑*/
+    border-color: rgba(76, 175, 80, 0.6);
+}
+
+.choice-btn.incorrect {
+    background: rgba(244, 67, 54, 0.4); /*半透明の赤*/
+    border-color: rgba(244, 67, 54, 0.6);
+}
+
+#next-btn.disabled {
+    background: #ccc;
+    cursor: not-allowed;
+    pointer-events: none; /*クリックできないようにする*/
+}
+
+#next-btn.active {
+    background: #4a6cf7;
+}
+
+#next-btn.active:hover {
+    background: #3a5ce0;
+}

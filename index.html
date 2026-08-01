@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>単語クイズ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="quiz-container">
+        <div id="question-area">
+            <h2 id="question-text">問題文がここに入る</h2>
+            <button id="speak-btn">🔊</button>
+        </div>
+
+        <div id="choices">
+            <button class="choice-btn"><span class="choice-number">1</span><span class="choice-text"></span></button>
+            <button class="choice-btn"><span class="choice-number">2</span><span class="choice-text"></span></button>
+            <button class="choice-btn"><span class="choice-number">3</span><span class="choice-text"></span></button>
+        </div>
+
+        <p id="result-text"></p>
+
+        <button id="next-btn" class="disabled">次へ</button>
+    </div>
+
+    <script src="wordlist.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
