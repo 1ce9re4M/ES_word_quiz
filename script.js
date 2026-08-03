@@ -3,7 +3,7 @@ let currentQuestion; //今出題中の問題を保存しとく場所
 function speakWord(word) {
     const utterance = new SpeechSynthesisUtterance(word);
     utterance.lang = "es-ES"; //英語で読み上げる
-    utterance.rate = 0.9; //音声速度
+    utterance.rate = 1; //音声速度
     speechSynthesis.speak(utterance);
 }
 
